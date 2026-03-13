@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youcef Nassim | Développeur Frontend &amp; Designer UX/UI</title>
+    <meta name="description" content="Portfolio de Youcef Nassim - Développeur Frontend et Designer UX/UI créant des expériences digitales captivantes.">
+    <meta property="og:title" content="Youcef Nassim | Développeur Frontend &amp; Designer UX/UI">
+    <meta property="og:description" content="Découvrez mon portfolio de projets web modernes et responsives.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://youcefnassim.github.io/CVweb/">
+    <meta property="og:image" content="img/phtoo de profile.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-loaded">
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="logo">Y<span>oucef Nassim</span>.</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="index.html" class="active" data-i18n="nav_home">Accueil</a>
+            <a href="À Propos.html" data-i18n="nav_about">À Propos</a>
+            <a href="CV.html" data-i18n="nav_resume">CV</a>
+            <a href="Services.html" data-i18n="nav_services">Services</a>
+            <a href="Portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+            <a href="Offres.html" data-i18n="nav_offers">Offres</a>
+            <a href="Contact.html" data-i18n="nav_contact">Contact</a>
+        </nav>
+        <div class="header-toggles" style="display: flex; gap: 1rem; align-items: center; margin-left: 2rem;">
+            <button id="theme-toggle" class="toggle-btn" style="background: transparent; border: 1px solid var(--text-color); color: var(--text-color); border-radius: 50%; width: 35px; height: 35px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; transition: 0.3s;"><i class='bx bx-moon'></i></button>
+            <button id="lang-toggle" class="toggle-btn" style="background: transparent; border: 1px solid var(--text-color); color: var(--text-color); border-radius: 20px; padding: 0.5rem 1rem; cursor: pointer; font-weight: 600; transition: 0.3s;">FR</button>
+        </div>
+
+    </header>
+
+    <!-- Section Accueil -->
+    <section class="home" id="home">
+        <!-- Floating Chips -->
+        <div class="floating-chip chip-1"><i class='bx bx-code-alt'></i> UI Magic</div>
+        <div class="floating-chip chip-2"><i class='bx bx-paint'></i> Frontend Dev</div>
+        
+        <div class="home-content">
+            <h1 class="glitch-text">Bonjour, Je suis <br><span class="gradient-text">Youcef Nassim</span></h1>
+            <div class="text-animate">
+                <h3><span class="multiple-text"></span></h3>
+            </div>
+            <p>Designer UX/UI & Développeur Frontend créant des expériences digitales captivantes. Passionné par le design <b>glassmorphism</b> et les interfaces web modernes et réactives.</p>
+            
+            <div class="btn-box">
+                <a href="#portfolio" class="btn btn-primary">Voir Projets</a>
+                <a href="#contact" class="btn btn-outline">Me Contacter <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            
+            <div class="home-sci">
+                <a href="https://github.com/youcefnassim" target="_blank"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/youcef-nassim-ben-maamar-791244219/" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://x.com/youcef5nassim?t=jWttkvWmE7Of-_HBeMR76Q&s=09" target="_blank"><i class='bx bxl-twitter'></i></a>
+                <a href="https://www.instagram.com/yusuf_5_nassim/" target="_blank"><i class='bx bxl-instagram'></i></a>
+            </div>
+        </div>
+
+        <div class="home-code-window">
+            <div class="window-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="window-title">nassim@portfolio: ~</span>
+            </div>
+            <div class="window-body" id="terminal-body" style="height: 250px; overflow-y: auto; display: flex; flex-direction: column; cursor: text;">
+                <div class="terminal-output" id="terminal-output" style="margin-bottom: 10px;">
+                    <span style="color: #61afef;">Welcome to Youcef Nassim's Interactive Terminal v1.0.0</span><br>
+                    <span style="color: #98c379;">Type 'help' to see available commands.</span>
+                </div>
+                <div class="terminal-input-line" style="display: flex; gap: 10px; align-items: center;">
+                    <span class="prompt" style="color: #e5c07b;">visitor@portfolio:~$</span>
+                    <input type="text" id="terminal-input" autocomplete="off" spellcheck="false" style="background: transparent; border: none; color: #abb2bf; font-family: 'Fira Code', monospace; font-size: 1.3rem; outline: none; flex: 1;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Leader Image -->
+        <div class="home-leader-img">
+            <img src="img/leader..jpg" alt="Youcef Nassim - Leader" loading="lazy">
+        </div>
+    </section>
+
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Don't Copyright &copy; 2025 by Youcef Nassim | Muchas gracias afición SUIIIIIIII.</p>
+        </div>
+
+        <div class="footer-iconTop">
+            <a href="#"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <div class="chatbot-header-info">
+                <div class="chatbot-avatar">
+                    <i class='bx bx-bot'></i>
+                </div>
+                <div>
+                    <h3>Assistant Youcef</h3>
+                    <p>En ligne</p>
+                </div>
+            </div>
+            <button class="chatbot-close" id="chatbotClose">
+                <i class='bx bx-x'></i>
+            </button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="message bot-message">
+                <div class="message-avatar">
+                    <i class='bx bx-bot'></i>
+                </div>
+                <div class="message-content">
+                    <p>Bonjour ! Je suis l'assistant de Youcef Nassim. Comment puis-je vous aider aujourd'hui ?</p>
+                </div>
+            </div>
+        </div>
+        <div class="chatbot-input-container">
+            <input type="text" id="chatbotInput" placeholder="Tapez votre message..." class="chatbot-input">
+            <button id="chatbotSend" class="chatbot-send-btn">
+                <i class='bx bx-send'></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Chatbot Toggle Button -->
+    <button class="chatbot-toggle" id="chatbotToggle">
+        <i class='bx bx-message-rounded'></i>
+        <span class="chatbot-notification"></span>
+    </button>
+
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
